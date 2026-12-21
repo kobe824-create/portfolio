@@ -66,7 +66,7 @@ Technology: Node.js, Express, MySQL.
 PROFESSIONAL EXPERIENCE
 =======================
 
-DDIN Company — Software Development Intern
-Norsken House, Kigali | 17 March 2025 – 17 April 2025
+DDIN Company — Software Developer
+Norsken House, Kigali | 2025 – Present
 
-Contributed across frontend, backend and database work; integrated third-party REST APIs, including payment services; debugged existing applications; wrote unit and integration tests; and worked with PostgreSQL, MongoDB, Git and GitHub.
+After completing my internship at DDIN (17 March 2025 – 17 April 2025), I was hired as a Software Developer and continue working with the team. I contribute across frontend, backend and database work; integrate third-party REST APIs, including payment services; debug existing applications; write unit and integration tests; and work with PostgreSQL, MongoDB, Git and GitHub.

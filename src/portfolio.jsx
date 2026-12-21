@@ -296,7 +296,7 @@ function Portfolio() {
             <div className="section-heading">
               <div>
                 <p className="eyebrow">Experience <span className="section-number">01</span></p>
-                <h2>Learning in a<br /><em>working team.</em></h2>
+                <h2>From intern to<br /><em>software developer.</em></h2>
               </div>
               <p className="section-aside">I value the small, steady parts of shipping: asking a clear question, testing the edge case and leaving a useful note for whoever picks it up next.</p>
             </div>
@@ -304,16 +304,17 @@ function Portfolio() {
             <article className="experience-card">
               <div className="experience-date">
                 <BriefcaseBusiness size={17} />
-                <span>17 Mar — 17 Apr 2025</span>
+                <span>2025 — Present</span>
               </div>
               <div className="experience-main">
                 <p className="eyebrow">DDIN Company · Kigali</p>
-                <h3>Software Development Intern</h3>
-                <p className="experience-summary">Contributed across frontend, backend and database work on active business applications.</p>
+                <h3>Software Developer</h3>
+                <p className="experience-summary">After completing my internship at DDIN (17 Mar — 17 Apr 2025), I was hired as a Software Developer and continue working with the team.</p>
+                <p className="experience-summary">I contribute across frontend, backend and database work on active business applications.</p>
                 <ul className="experience-points">
-                  <li>Integrated third-party REST APIs, including payment and external service providers, with attention to validation and error handling.</li>
-                  <li>Debugged existing applications and wrote unit and integration tests to support stable changes.</li>
-                  <li>Worked with PostgreSQL and MongoDB, and used Git and GitHub in a collaborative development workflow.</li>
+                  <li>Integrate third-party REST APIs, including payment and external service providers, with attention to validation and error handling.</li>
+                  <li>Debug existing applications and write unit and integration tests to support stable changes.</li>
+                  <li>Work with PostgreSQL and MongoDB, and use Git and GitHub in a collaborative development workflow.</li>
                 </ul>
               </div>
             </article>
