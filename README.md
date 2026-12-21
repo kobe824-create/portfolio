@@ -1,16 +1,26 @@
-# React + Vite
+# Iradukunda Happy — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React portfolio for Iradukunda Happy, a full-stack developer based in Kigali, Rwanda. It presents project stories from field operations, finance, care services, education and payments, along with experience, skills and contact details.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Install dependencies with npm install.
+- Start the development server with npm run dev.
+- Create a production build with npm run build.
 
-## React Compiler
+The downloadable résumé is served from public/Iradukunda-Happy-CV.pdf.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Featured work
 
-## Expanding the ESLint configuration
+- DDIN TC Visit & Reporting System: offline-ready field visits, evidence capture, territory workflows and reporting.
+- DDIN Finance Reconciliation System: statement imports, transaction matching, exception review, approvals and audit history.
+- Wellness Home Care: booking review, service coordination, attendance, client records, invoices and payroll.
+- Moola API: GT Bank UAT workflows with idempotent writes, transaction lookup and reconciliation follow-up.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Other project notes and technology details are shown in the portfolio.
+
+## Contact
+
+- Email: iradukunda1happy1@gmail.com
+- GitHub: github.com/kobe824-create
+- LinkedIn: linkedin.com/in/iradukunda-happy-7873a1277

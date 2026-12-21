@@ -1,69 +1,72 @@
-ACADEMIC OPERATIONS: PROJECT DESCRIPTION AND OBJECTIVES
+PORTFOLIO PROJECT NOTES
+======================
 
-1. PROJECT OVERVIEW
-Academic Operations is a robust, full-stack school management system designed to modernize and streamline academic administration. Developed using the MERN (MongoDB, Express, React, Node.js) stack, the application provides a centralized hub for managing students, educators, and academic records.
+These notes describe the work featured on the portfolio site. Project descriptions focus on workflows and implemented features; they do not use unverified outcome statistics.
 
-2. THE PROBLEM SOLVED
-Traditional school administrations have long suffered from the limitations of physical record-keeping. Storing hardcopies of student marks sheets presented several critical challenges:
-- High Vulnerability: Physical papers are easily lost, damaged, or misfiled, leading to permanent loss of student data.
-- Fragmentation: Records were often stored locally by individual teachers or shared informally via WhatsApp, making it difficult for the school to maintain a cohesive history.
-- Search Inefficiency: Retrieving historical data from physical archives is time-consuming and prone to error.
+1. DDIN TC VISIT AND REPORTING SYSTEM
+------------------------------------
+Field operations application for TC assignments, agent registration, GPS check-ins, photo evidence, reports and visit history. Its React PWA supports an offline field workflow and syncs saved visits when a connection returns. Role and territory rules shape access to assignments, transfers and reviews. A phone distribution service adds stock intake, accountable handoffs and inventory history.
 
-3. THE SOLUTION
-This system transforms academic operations by digitalizing the entire lifecycle of student records:
-- Centralized Archive: All records are stored in a secure, centralized database rather than on individual devices or physical folders.
-- Collaborative Management: Every authorized school participant (Admins, Teachers) contributes to a unified system, ensuring data is managed as a collective school asset rather than individual property.
-- Digital Persistence: By moving records to the cloud/server, the risk of "losing" a marks sheet is eliminated.
-- Professional Repository: Instead of fragmented sharing via WhatsApp, the school utilizes a formal repository for all digital assets (PDFs, Images, and Digital Marks Sheets).
+Technology: React, Node.js, Express, PostgreSQL, Docker.
 
-4. PROJECT OBJECTIVES
-- Unified School Administration: Providing a single point of truth for organizational structures.
-- Digital Academic Performance Tracking: Replacing manual processing with digital marks sheets that feature automated visualization and real-time editing.
-- Integrated Document Management: Establishing a professional, searchable repository for academic assets.
-- Data Security and Integrity: Implementing Role-Based Access Control (RBAC) and Audit Logging to ensure data is protected and traceable.
-- Operational Efficiency: Reducing the administrative burden through a streamlined interface and automated data exports (CSV).
+2. DDIN FINANCE RECONCILIATION SYSTEM
+------------------------------------
+Period-based workflow for importing bank and ledger files, normalizing transaction details, reviewing suggested matches and following up on exceptions. It supports CSV, Excel and text-based PDF imports, independent review, approvals, audit events and searchable period history.
 
-5. CORE TECHNICAL COMPONENTS
-- Student Management: Personal and academic identity tracking.
-- Class Structure: Defining academic divisions and teacher assignments.
-- Versatile File Handling: Support for both physical uploads and internal digital records.
-- Comprehensive Logging: tracking all create, update, and delete actions for accountability.
+Technology: Next.js, TypeScript, Neon PostgreSQL.
 
-================================================================================
+3. WELLNESS HOME CARE
+---------------------
+Home-care booking and operations system connecting household requests, administrative review, provider assignment, attendance, client records, invoices and payroll. Service availability is reviewed before a request is confirmed.
 
-PAYMENT VERIFICATION SYSTEM: PROJECT DESCRIPTION AND OBJECTIVES
+Technology: React, Express, PostgreSQL, Prisma, Docker.
 
-1. PROJECT OVERVIEW
-Payment Verification System is a robust verification system ensuring payment authenticity through multi-step confirmation codes before transaction finalization. It was built to provide secure transaction validation in financial workflows.
+4. DDIN PUBLIC WEBSITE AND AGENT REGISTRATION
+---------------------------------------------
+Public company website with an agent registration path connected to the existing KoboToolbox form through a server-side Express service.
 
-2. THE PROBLEM SOLVED
-Financial transactions are vulnerable to fraud without proper verification mechanisms. This system addresses:
-- Transaction Fraud: Preventing unauthorized or fraudulent payment attempts.
-- Verification Gaps: Ensuring every payment goes through a multi-step confirmation process.
-- Error Handling: Proper timeout and error management for failed verification attempts.
+Technology: React, Express, KoboToolbox API.
 
-3. THE SOLUTION
-A secure, multi-step verification pipeline that validates every transaction before finalization:
-- Code Generation: Secure, time-limited verification codes generated for each transaction.
-- Multi-Step Validation: Confirmation codes must pass through multiple validation checks.
-- Security Checks: Built-in safeguards against brute-force and replay attacks.
-- Transaction Safety: Atomic transaction handling ensures data integrity.
+5. CORPORATE PAYMENT SYSTEM
+---------------------------
+Financial workflow application covering salary processing, airtime, utility and tax payments, and digital wallets. Work described in the CV includes payment modules, core API endpoints, database design and authentication and authorization.
 
-4. TECHNICAL STACK
-- Backend: Node.js, Express
-- Database: MySQL
-- Validation: Validator.js
-- Security: Custom code generation and validation logic with timeout mechanisms
+Technology: React, Node.js, Express, PostgreSQL, Prisma, Redis, JWT.
 
-5. KEY FEATURES
-- Secure code generation algorithms
-- Multi-step validation logic
-- Comprehensive security checks
-- Transaction safety mechanisms
-- Proper error handling and timeout management
+6. MOOLA API AND GT BANK UAT INTEGRATION
+---------------------------------------
+Modular financial services API work with a GT Bank UAT integration for account inquiry, cash deposits and withdrawals, bill payment validation, OTP and transaction lookup. Write requests use idempotency keys; uncertain outcomes can be checked through transaction history before retrying, and a follow-on confirmation issue can be marked for reconciliation.
 
-6. IMPACT
-Zero fraudulent transactions since implementation.
+Technology: Node.js, Express, Axios, Redis, JWT.
 
-7. STATUS
-Production — Completed in 2024
+7. ACADEMIC OPERATIONS
+----------------------
+School management system for centralizing student, teacher, class and academic records. The design includes document storage, marksheets, role-based access, audit logging and CSV exports.
+
+Technology: MongoDB, Express, React, Node.js.
+
+8. SCHOOL STOCK MANAGEMENT
+--------------------------
+Educational inventory workflows for stock records, teacher requests, approval decisions and reporting.
+
+Technology: React, Node.js, Express, PostgreSQL, Prisma.
+
+9. FDF ASIDE SAVINGS GROUPS
+---------------------------
+Digital workflow for Ikibina savings groups, including contribution tracking, member management, meeting attendance and penalties.
+
+Technology: React, Node.js, Express, MongoDB, JWT.
+
+10. PAYMENT VERIFICATION SYSTEM
+-------------------------------
+Multi-step payment confirmation flow with time-limited verification codes, validation, timeout handling, error handling and transaction-safe finalization.
+
+Technology: Node.js, Express, MySQL.
+
+PROFESSIONAL EXPERIENCE
+=======================
+
+DDIN Company — Software Development Intern
+Norsken House, Kigali | 17 March 2025 – 17 April 2025
+
+Contributed across frontend, backend and database work; integrated third-party REST APIs, including payment services; debugged existing applications; wrote unit and integration tests; and worked with PostgreSQL, MongoDB, Git and GitHub.
